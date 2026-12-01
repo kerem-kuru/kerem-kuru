@@ -8,11 +8,14 @@ Kendi SaaS ürünlerini uçtan uca geliştiren bir **Full-Stack Web Geliştirici
 
 ## 🚀 Nelerle Uğraşıyorum?
 
-* 🛠 **Full-Stack Web:** ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) **React** ve ![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white) **Django REST Framework** ile uçtan uca SaaS ürünleri geliştiriyorum.
-* 🤖 **Yapay Zekâ Ajanları:** Birden fazla geliştiricinin aynı AI kodlama ajanlarıyla birlikte çalıştığı **Multiplayer Agent Rooms** projemi geliştiriyorum (TÜBİTAK 2209-A başvurusu).
-* 🔌 **LLM Entegrasyonları:** ![Gemini](https://img.shields.io/badge/-Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) **Google Gemini** ile web uygulamalarına chatbot ve akıllı veri aktarımı gibi özellikler ekliyorum.
+* 🛠 **Full-Stack Web:** ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind](https://img.shields.io/badge/-Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ile arayüz, ![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white) **Django REST Framework** ve ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ile backend geliştirerek uçtan uca SaaS ürünleri üretiyorum.
+* 🗄️ **Veri Katmanı:** ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) ile veri modelleme, ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ile önbellekleme yapıyorum.
+* 🐳 **Konteyner & Altyapı:** ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ile izole çalışma ortamları ve servisler hazırlıyorum.
+* 🤖 **Yapay Zekâ Ajanları:** ![Claude](https://img.shields.io/badge/-Claude-D97757?style=flat-square&logo=anthropic&logoColor=white) **Claude Agent SDK** ile birden fazla geliştiricinin aynı AI kodlama ajanlarıyla birlikte çalıştığı **Multiplayer Agent Rooms** projemi geliştiriyorum (TÜBİTAK 2209-A başvurusu).
+* 🔌 **LLM Entegrasyonları:** ![Claude](https://img.shields.io/badge/-Claude-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Gemini](https://img.shields.io/badge/-Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ile web uygulamalarına chatbot ve akıllı veri aktarımı gibi özellikler ekliyorum; projelerimi yapay zekâ destekli geliştirme araçlarıyla yürütüyorum.
+* 📱 **PWA:** ![PWA](https://img.shields.io/badge/-PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white) ile kurulum gerektirmeden mobilde çalışan arayüzler geliştiriyorum.
 * ✈️ **Simülasyon:** Kuruluş aşamasındaki **Tulpar X** TEKNOFEST Savaşan İHA takımında simülasyon tarafında görev alacağım.
-* 🌱 **Şu an öğreniyorum:** ![Nuxt](https://img.shields.io/badge/-Nuxt.js-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white) **Nuxt.js**
+* 🌱 **Şu an öğreniyorum:** ![Nuxt.js](https://img.shields.io/badge/-Nuxt.js-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white)
 
 ---
 
